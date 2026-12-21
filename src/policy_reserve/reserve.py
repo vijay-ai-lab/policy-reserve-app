@@ -7,10 +7,13 @@ year ``k + 1`` given the policyholder is alive at the start of that year.
 
 from __future__ import annotations
 
+import math
 from collections.abc import Sequence
 
 
 def _validate(face: float, qx: Sequence[float], i: float, premium: float, t: int) -> None:
+    if not math.isfinite(face) or not math.isfinite(premium):
+        raise ValueError("face and premium must be finite")
     if face < 0:
         raise ValueError("face must be non-negative")
     if premium < 0:
