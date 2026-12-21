@@ -1,0 +1,37 @@
+name: release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      simulate_failure:
+        description: Rollback drill (fail the production smoke step)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+
+jobs:
+  ci:
+    uses: vijay-ai-lab/ai-sdlc-framework/.github/workflows/ci.yml@main
+    permissions:
+      contents: read
+      issues: read
+      pull-requests: read
+    with:
+      intent-approvers: vingle-cmyk
+
+  release:
+    needs: ci
+    uses: vijay-ai-lab/ai-sdlc-framework/.github/workflows/release.yml@main
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    with:
+      simulate-failure: ${{ inputs.simulate_failure == true }}
