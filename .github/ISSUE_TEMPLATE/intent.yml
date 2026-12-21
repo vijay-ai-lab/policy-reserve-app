@@ -1,0 +1,47 @@
+name: Intent
+description: State what is needed and how we will know it is done. This is the input contract for agents and humans.
+title: "[Intent] "
+labels: ["intent"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or goal
+      description: What needs to change, and why.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Testable statements, one per line. Each must be checkable by a test.
+      placeholder: "- Given ..., when ..., then ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: data
+    attributes:
+      label: Data touched
+      options:
+        - None
+        - Synthetic only
+        - Real data (needs human-only path)
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk tier
+      description: High means it changes calculation or financial logic.
+      options:
+        - Low
+        - High
+    validations:
+      required: true
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: Out of scope
+      description: What this change must not touch.
+    validations:
+      required: true

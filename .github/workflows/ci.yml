@@ -1,0 +1,20 @@
+name: ci
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: vijay-ai-lab/ai-sdlc-framework/.github/workflows/ci.yml@main
+    permissions:
+      contents: read
+      issues: read
+      pull-requests: read
+    with:
+      min-coverage: 80
+      max-changed-lines: 400
+      intent-approvers: vingle-cmyk

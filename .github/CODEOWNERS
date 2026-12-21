@@ -1,0 +1,21 @@
+# Paths that judge or control the pipeline. Changes need review from the code owner,
+# including changes proposed by agents.
+/.github/               @vingle-cmyk
+/tests/oracles/         @vingle-cmyk
+/tools/                 @vingle-cmyk
+/pyproject.toml         @vingle-cmyk
+/requirements-dev.lock  @vingle-cmyk
+/Makefile               @vingle-cmyk
+/AGENTS.md              @vingle-cmyk
+conftest.py                     @vingle-cmyk
+pytest.ini                      @vingle-cmyk
+tox.ini                         @vingle-cmyk
+setup.cfg                       @vingle-cmyk
+setup.py                        @vingle-cmyk
+.coveragerc                     @vingle-cmyk
+ruff.toml                       @vingle-cmyk
+.ruff.toml                      @vingle-cmyk
+/requirements-dev.in            @vingle-cmyk
+/tests/test_oracle.py           @vingle-cmyk
+/tests/test_sandbox.py          @vingle-cmyk
+/src/policy_reserve/smoke.py    @vingle-cmyk
