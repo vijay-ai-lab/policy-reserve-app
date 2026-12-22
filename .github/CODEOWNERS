@@ -26,3 +26,5 @@ ruff.toml                       @vingle-cmyk
 /.husky/                @vingle-cmyk
 /.pre-commit-config.yaml @vingle-cmyk
 /CLAUDE.md              @vingle-cmyk
+
+# drill 1797966207
