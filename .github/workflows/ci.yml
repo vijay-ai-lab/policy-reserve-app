@@ -9,12 +9,10 @@ permissions:
 
 jobs:
   ci:
-    uses: vijay-ai-lab/ai-sdlc-framework/.github/workflows/ci.yml@main
+    # Pin to a framework commit sha (run pin-framework.sh). Never a branch name.
+    uses: vijay-ai-lab/ai-sdlc-framework/.github/workflows/ci.yml@7846f5666429f08ce982e21336811479c1dffae9
     permissions:
       contents: read
       issues: read
       pull-requests: read
-    with:
-      min-coverage: 80
-      max-changed-lines: 400
-      intent-approvers: vingle-cmyk
+      id-token: write

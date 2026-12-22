@@ -19,3 +19,10 @@ ruff.toml                       @vingle-cmyk
 /tests/test_oracle.py           @vingle-cmyk
 /tests/test_sandbox.py          @vingle-cmyk
 /src/policy_reserve/smoke.py    @vingle-cmyk
+/policy/                @vingle-cmyk
+/tests/                 @vingle-cmyk
+/.claude/               @vingle-cmyk
+/.githooks/             @vingle-cmyk
+/.husky/                @vingle-cmyk
+/.pre-commit-config.yaml @vingle-cmyk
+/CLAUDE.md              @vingle-cmyk

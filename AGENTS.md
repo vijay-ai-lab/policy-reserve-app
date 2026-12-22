@@ -19,3 +19,9 @@ Python 3.12, src layout (`src/policy_reserve`), pytest, ruff. Synthetic data onl
 - Do not add a dependency without stating why in the PR description.
 - No network calls, no secrets, no real data.
 - Never claim tests passed. CI decides.
+
+## Policy and dependencies
+- `policy/policy.toml` holds the limits, approvers and the dependency allowlist. It is protected: never edit it.
+- Use only packages on the allowlist (`[dependencies].allowed` in the policy). If you need another, say so
+  in the PR description, with the reason, and stop. A person approves it in a separate PR first.
+- Never edit `.claude/`, `.githooks/`, `.husky/`, `tests/` helpers that judge results, or `CLAUDE.md`.
