@@ -23,6 +23,7 @@ jobs:
       contents: read
       issues: read
       pull-requests: read
+      id-token: write
 
   release:
     needs: ci
