@@ -18,17 +18,15 @@ concurrency:
 
 jobs:
   ci:
-    uses: vijay-ai-lab/ai-sdlc-framework/.github/workflows/ci.yml@main
+    uses: vijay-ai-lab/ai-sdlc-framework/.github/workflows/ci.yml@0c2658e5c0436e04a0610b6c41a96d432f6cbd8f
     permissions:
       contents: read
       issues: read
       pull-requests: read
-    with:
-      intent-approvers: vingle-cmyk
 
   release:
     needs: ci
-    uses: vijay-ai-lab/ai-sdlc-framework/.github/workflows/release.yml@main
+    uses: vijay-ai-lab/ai-sdlc-framework/.github/workflows/release.yml@0c2658e5c0436e04a0610b6c41a96d432f6cbd8f
     permissions:
       contents: write
       id-token: write
