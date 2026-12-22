@@ -34,3 +34,14 @@ allowed = [
   "pytest-cov",
   "ruff",
 ]
+
+[protected]
+# Paths an agent-authored pull request may never change. The framework adds its own floor list
+# (workflows, policy, CODEOWNERS, build and lint config, lock files); this list can only add to it.
+extra = [
+  "tests/oracles/*",
+  "tools/*",
+  "tests/test_oracle.py",
+  "tests/test_sandbox.py",
+  "src/policy_reserve/smoke.py",
+]

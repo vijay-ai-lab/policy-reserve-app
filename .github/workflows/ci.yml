@@ -10,7 +10,7 @@ permissions:
 jobs:
   ci:
     # Pin to a framework commit sha (run pin-framework.sh). Never a branch name.
-    uses: vijay-ai-lab/ai-sdlc-framework/.github/workflows/ci.yml@7846f5666429f08ce982e21336811479c1dffae9
+    uses: vijay-ai-lab/ai-sdlc-framework/.github/workflows/ci.yml@465512510f79b8694505510b4bd039b2cb78f5ae
     permissions:
       contents: read
       issues: read
