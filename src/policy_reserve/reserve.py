@@ -18,10 +18,14 @@ def _validate(face: float, qx: Sequence[float], i: float, premium: float, t: int
         raise ValueError("face must be non-negative")
     if premium < 0:
         raise ValueError("premium must be non-negative")
+    if not math.isfinite(i):
+        raise ValueError("interest rate must be finite")
     if i <= -1:
         raise ValueError("interest rate must be greater than -1")
     if len(qx) == 0:
         raise ValueError("qx must not be empty")
+    if any(math.isnan(q) for q in qx):
+        raise ValueError("qx must not contain NaN")
     if any(q < 0 or q > 1 for q in qx):
         raise ValueError("each qx must be between 0 and 1")
     if not 0 <= t <= len(qx):
