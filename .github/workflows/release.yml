@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   ci:
-    uses: vijay-ai-lab/ai-sdlc-framework/.github/workflows/ci.yml@0c2658e5c0436e04a0610b6c41a96d432f6cbd8f
+    uses: vijay-ai-lab/ai-sdlc-framework/.github/workflows/ci.yml@6eb579f62bd0f8bf0962fa0354b4ac8be4900118
     permissions:
       contents: read
       issues: read
@@ -27,7 +27,7 @@ jobs:
 
   release:
     needs: ci
-    uses: vijay-ai-lab/ai-sdlc-framework/.github/workflows/release.yml@0c2658e5c0436e04a0610b6c41a96d432f6cbd8f
+    uses: vijay-ai-lab/ai-sdlc-framework/.github/workflows/release.yml@6eb579f62bd0f8bf0962fa0354b4ac8be4900118
     permissions:
       contents: write
       id-token: write
